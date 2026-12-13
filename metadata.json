@@ -1,0 +1,6 @@
+{
+  "name": "NexusContent AI",
+  "description": "AI-Powered Content Repurposing & Viral Growth Platform generating millions in revenue worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
